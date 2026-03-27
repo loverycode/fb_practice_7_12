@@ -1,0 +1,6 @@
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 4 колонки */
+  gap: 20px;                              /* отступы между карточками */
+  margin: 20px 0;
+}
